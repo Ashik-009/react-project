@@ -28,7 +28,7 @@ const Footer = () => {
                 <Link to="/" className="hover:text-orange-600 transition-colors duration-200">Home</Link>
               </li>
               <li>
-                <Link to="/menu" className="hover:text-orange-600 transition-colors duration-200">Our Menu</Link>
+                <Link to="/Allproducts" className="hover:text-orange-600 transition-colors duration-200">Our Products</Link>
               </li>
               <li>
                 <Link to="/about" className="hover:text-orange-600 transition-colors duration-200">About Us</Link>
@@ -45,18 +45,18 @@ const Footer = () => {
               Support
             </h4>
             <ul className="space-y-3 font-medium text-gray-600">
-              <li>
-                <a href="#" className="hover:text-orange-600 transition-colors duration-200">FAQ</a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-orange-600 transition-colors duration-200">Contact Us</a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-orange-600 transition-colors duration-200">Privacy Policy</a>
-              </li>
-              <li>
-                <a href="#" className="hover:text-orange-600 transition-colors duration-200">Terms of Service</a>
-              </li>
+                <li>
+                  <Link to="/FAQ" className="hover:text-orange-600 transition-colors duration-200">F A Q</Link>
+                </li>
+                <li>
+                  <Link to="/Contact" className="hover:text-orange-600 transition-colors duration-200">Contact Us</Link>
+                </li>
+                <li>
+                  <Link to="/privacy" className="hover:text-orange-600 transition-colors duration-200">Privacy Policy</Link>
+                </li>
+                <li>
+                  <Link to="/Terms" className="hover:text-orange-600 transition-colors duration-200">Terms of Service</Link>
+                </li>
             </ul>
           </div>
 

@@ -9,6 +9,12 @@ import Allproducts from './Pages/Allproducts';
 import Singleproduct from './Pages/Singleproduct';
 import Tablets from './Pages/Tablets';
 import ForgotPassword from './Pages/ForgotPassword';
+import OrderPage from './Pages/Orderpage';
+import FAQ from './Pages/FAQ';
+import ContactUs from './Pages/ContactUs';
+import PrivacyPolicy from './Pages/PrivacyPolicy';
+import TermsOfService from './Pages/TermsOfService';
+import Dashboard from './Pages/Dashboard';
 
 
 
@@ -25,9 +31,15 @@ const App = () => {
         <Route path="/Login" element={<Login/>} />
         <Route path="/Register" element={<Register/>} />
         <Route path="/Tablets" element={<Tablets/>} />
-        <Route path='/' element={<Allproducts/>} />
+        <Route path='/Allproducts' element={<Allproducts/>} />
         <Route path='/Single/:id' element={<Singleproduct/>} />
         <Route path='/ForgotPassword' element={<ForgotPassword/>} />
+        <Route path='/Order' element={<OrderPage/>}/>
+        <Route path='/FAQ' element={<FAQ/>}/>
+        <Route path='/Contact' element={<ContactUs/>}/>
+        <Route path='/Privacy' element={<PrivacyPolicy/>}/>
+        <Route path='/Terms' element={<TermsOfService/>}/>
+        <Route path='/Dashboard' element={<Dashboard/>}/>
 
       </Routes>
     
