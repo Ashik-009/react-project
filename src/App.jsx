@@ -34,11 +34,11 @@ const App = () => {
         <Route path='/Allproducts' element={<Allproducts/>} />
         <Route path='/Single/:id' element={<Singleproduct/>} />
         <Route path='/ForgotPassword' element={<ForgotPassword/>} />
-        <Route path='/Order' element={<OrderPage/>}/>
+        <Route path='/OrderPage' element={<OrderPage/>}/>
         <Route path='/FAQ' element={<FAQ/>}/>
-        <Route path='/Contact' element={<ContactUs/>}/>
-        <Route path='/Privacy' element={<PrivacyPolicy/>}/>
-        <Route path='/Terms' element={<TermsOfService/>}/>
+        <Route path='/ContactUs' element={<ContactUs/>}/>
+        <Route path='/PrivacyPolicy' element={<PrivacyPolicy/>}/>
+        <Route path='/TermsOfService' element={<TermsOfService/>}/>
         <Route path='/Dashboard' element={<Dashboard/>}/>
 
       </Routes>
