@@ -2,7 +2,7 @@ import React from 'react';
 import { Route, Routes } from 'react-router-dom';
 import Home from './Pages/Home';
 import About from './Pages/About';
-import Login from './Authentificatiions/login';
+import Login from './Authentificatiions/Login';
 import Register from './Authentificatiions/Register';
 import Navbar from './Pages/Navbar';
 import Allproducts from './Pages/Allproducts';
